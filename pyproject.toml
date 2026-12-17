@@ -1,9 +1,24 @@
 [project]
 name = "oncology-ml-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Breast cancer classification using machine learning and statistical analysis."
 readme = "README.md"
 requires-python = ">=3.13"
+
+authors = [
+    { name = "Timofey Avdeev" }
+]
+
+keywords = [
+    "machine-learning",
+    "data-science",
+    "oncology",
+    "breast-cancer",
+    "classification",
+    "statistical-analysis",
+    "scikit-learn",
+    "biomedical-data"
+]
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
@@ -35,3 +50,14 @@ select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+
+[project.urls]
+Homepage = "https://github.com/xrenosoma/oncology-ml-lab"
+Repository = "https://github.com/xrenosoma/oncology-ml-lab"
+Issues = "https://github.com/xrenosoma/oncology-ml-lab/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"
