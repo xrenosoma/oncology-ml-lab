@@ -39,5 +39,8 @@ htmlcov/
 .DS_Store
 
 # IDE
-.vscode/
+.vscode/*
 .idea/
+# Shared VS Code configuration
+!.vscode/settings.json
+!.vscode/extensions.json
